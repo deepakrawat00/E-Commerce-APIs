@@ -242,7 +242,7 @@ export const Login = async (req, res) => {
         `;
         await sendEmail(email, subject, loginSuccessTemplate);
         const updatedUser = await User.findById(user._id)
-        const token = generateToken(updateedUser);
+        const token = generateToken(updatedUser);
         res.cookie("token", token, {
             httpOnly: true,
             secure: true,
