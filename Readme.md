@@ -17,6 +17,22 @@ This is a comprehensive REST API documentation for the E-Commerce Backend applic
 
 ---
 
+Tech Stack:
+Node.js
+Express.js
+MongoDB
+JWT Authentication
+Cloudinary
+---
+Features:
+User authentication with OTP
+Product & collection management
+Media upload
+RESTful APIs
+Rate limiting
+
+---
+
 ## Users API
 
 ### 1. Register User
